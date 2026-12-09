@@ -1,0 +1,9 @@
+{
+  "name": "iotdbeco/iotdb-rest-php",
+  "description": "Model-aware PHP connector for IoTDB REST APIs",
+  "type": "library",
+  "license": "Apache-2.0",
+  "require": { "php": ">=8.1" },
+  "autoload": { "psr-4": { "IoTDB\\RestConnector\\": "src/" } },
+  "scripts": { "test": "php tests/run.php" }
+}
