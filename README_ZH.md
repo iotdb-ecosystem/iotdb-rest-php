@@ -22,3 +22,7 @@
 ```sh
 php tests/run.php
 ```
+
+## 上游来源
+
+本项目是 [`Yurunsoft/tdengine-restful-connector`](https://github.com/Yurunsoft/tdengine-restful-connector) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的数据管道集成。上游采用 MIT 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
