@@ -1,3 +1,5 @@
+> **Archived.** Superseded by [`iotdb-php-client`](https://github.com/iotdb-ecosystem/iotdb-php-client), the maintained PHP client for Apache IoTDB.
+
 # PHP REST Connector
 
 A dependency-free PHP connector for tree-shaped and table-oriented REST query APIs.

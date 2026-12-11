@@ -1,3 +1,5 @@
+> **已归档。** 由 [`iotdb-php-client`](https://github.com/iotdb-ecosystem/iotdb-php-client) 取代，后者是持续维护的 PHP 客户端。
+
 # PHP REST 连接器
 
 一个无第三方依赖的 PHP 连接器，可访问树形与表格化 REST 查询接口。
