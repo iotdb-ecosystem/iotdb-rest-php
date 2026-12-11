@@ -24,7 +24,3 @@ Run the protocol and result-mapping tests with:
 ```sh
 php tests/run.php
 ```
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`Yurunsoft/tdengine-restful-connector`](https://github.com/Yurunsoft/tdengine-restful-connector), a TDengine connector integration. Upstream is licensed under MIT; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
